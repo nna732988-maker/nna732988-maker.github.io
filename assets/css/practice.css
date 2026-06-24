@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-color: #807d7b;
+}
+/*Univesal parper*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    /*background-color: #807d7b;*/
+}
+
+/*heading*/
+h1,h2,h3,h4,h5,h6{
+    font-family: 'Oswald', sans-serif;
+}
+
+p{
+    font-family: 'Raleway' , sans-serif;
+}
+
+.wrapper{
+    width: 100%;
+max-width: 100%;
+    margin: 0 auto;
+}
+/*(1) Heder Area*/
+
+.header{
+    overflow: auto;
+   
+   width: 100%;
+
+  
+}
+.header h1{
+width: auto;
+height: auto;
+float: left;
+display: flex;
+
+
+}
+    
+
+.header h1 a{
+    background-color: darkcyan;
+    color: #e6d8a8;
+    text-decoration: none;
+    /*border: 1px solid red;*/
+    /*width: 50PX;ここを50Pxにすることでロゴを潰している*/
+    height: auto;
+    padding: 0.5em 1em;/* I had set this part to 300% at first by mistake  */
+    display: flex;
+    width: auto;
+}
+.header ul{
+   /*width: 50%;*/
+     /*float: left;*/
+     padding-top: 0.5em;
+     padding: left 5em; ;
+     background-color: rgb(155, 191, 158);
+}
+.header ul li{
+    display: inline-block;
+margin-left:1em ;
+}
+.header ul li a{
+    font-family: 'Raleway',sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    color: #312a23;
+
+}
+.header p{
+    margin:0 ;
+    text-align: center;
+border-bottom: dashed green;
+border-top: dashed green;
+font-weight: 700;
+background-color: rgb(155, 191, 158);
+}
